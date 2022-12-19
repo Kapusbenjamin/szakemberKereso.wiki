@@ -1,4 +1,4 @@
-## 
+## Funkció- és tartalomlista
 * Regisztráció
     * Név, Jelszó, E-mail cím, Telefonszám, Lakhely, Felhasználó típus, ÁSZF
     * Reg. gomb
