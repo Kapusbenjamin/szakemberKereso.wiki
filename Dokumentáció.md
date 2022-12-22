@@ -2,7 +2,7 @@
 [SzakemberKeresoDB.txt](https://github.com/Kapusbenjamin/szakemberKereso/files/10286904/SzakemberKeresoDB.txt)
 > users tábla: delete_id lehet NULL akkor nincs törölve!?
 
-> deletes tábla: más? Tudok szerkeszteni???
+> deletes tábla: más?
 
 > companies tábla: más kell? vagy ezek is fölösek?
 ## Funkció- és tartalomlista
