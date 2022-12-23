@@ -14,7 +14,7 @@
 * értékelések 
 ![Profil_ertekeles](https://user-images.githubusercontent.com/102282558/209357865-c78dab34-c9ae-44e8-804d-43098623db63.png)
 * Befejezett munkák
-![Uploading Profil_befejezett-munkak.png…]()
+![Profil_befejezett-munkak](https://user-images.githubusercontent.com/102282558/209358102-87139ec6-3bed-4d02-89f7-9f8cd6c30012.png)
 * Szakemberré változtatás
 ![Profil_szakembervalt](https://user-images.githubusercontent.com/102282558/209357972-2704346e-b8e3-42b1-a284-db1696beec28.png)
 
