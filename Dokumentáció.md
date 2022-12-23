@@ -1,5 +1,5 @@
 ## DB-terv
-https://github.com/Kapusbenjamin/szakemberKereso/blob/main/SzakemberKeresoDB.sql
+[SzakemberKeresoDB.sql]https://github.com/Kapusbenjamin/szakemberKereso/blob/main/SzakemberKeresoDB.sql
 ## Funkció- és tartalomlista
 * Regisztráció
     * Név, Jelszó, E-mail cím, Telefonszám, Lakhely, Felhasználó típus, ÁSZF
