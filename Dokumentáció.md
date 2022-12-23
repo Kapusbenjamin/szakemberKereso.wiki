@@ -1,10 +1,5 @@
 ## DB-terv
-[SzakemberKeresoDB.txt](https://github.com/Kapusbenjamin/szakemberKereso/files/10286904/SzakemberKeresoDB.txt)
-> users tábla: delete_id lehet NULL akkor nincs törölve!?
-
-> deletes tábla: más?
-
-> companies tábla: más kell? vagy ezek is fölösek?
+https://github.com/Kapusbenjamin/szakemberKereso/blob/main/SzakemberKeresoDB.sql
 ## Funkció- és tartalomlista
 * Regisztráció
     * Név, Jelszó, E-mail cím, Telefonszám, Lakhely, Felhasználó típus, ÁSZF
