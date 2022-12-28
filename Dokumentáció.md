@@ -110,5 +110,6 @@
 * Adatok megváltoztatása
    * Üres mező
    * Már meglévő feltételek teljesülése
+* Leírások max 2000 karakter
 
 > Naptár a szakembereknek mikor dolgoznak
