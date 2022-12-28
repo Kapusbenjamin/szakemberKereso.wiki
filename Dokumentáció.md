@@ -25,14 +25,14 @@
        * Lokalizáció alapján
        * Szakterület
     * Hirdetések kilistázása
-       * Hirdető neve, szakterület, vonzáskörzet, (cím), rövid leírás, értékelés
+       * Hirdető neve, szakterület, vonzáskörzet, rövid leírás, értékelés
        * Kedvencekhez adás
        * Bővebben
     * Szakember
        * Új hirdetés
 * Hirdetés felület
     * Információk kiírása
-       * Hirdető neve (profil), szakterület, vonzáskörzet, (cím), leírás, értékelés
+       * Hirdető neve (profil), szakterület, vonzáskörzet, leírás, értékelés
     * Kedvencekhez adás
     * Kapcsolatfelvétel
 * Üzenetek felület
