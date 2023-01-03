@@ -163,7 +163,7 @@
 * jobtags
     * getAllJobTags - összes Jobtag lekérése
     * getJobTagById - Jobtagek lekérése
-* messages CCCC
+* messages
     * createMessage - Üzenet létrehozása
     * checkMessage - Üzenet lecsekkolása
     * getAllMessagesByUserId - userhez tartozó üzenetek lekérése
