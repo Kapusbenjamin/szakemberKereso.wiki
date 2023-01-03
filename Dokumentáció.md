@@ -163,14 +163,26 @@
 * jobtags
     * getAllJobTags - összes Jobtag lekérése
     * getJobTagById - Jobtagek lekérése
-* messages
+* messages CCCC
     * createMessage - Üzenet létrehozása
     * checkMessage - Üzenet lecsekkolása
-    * getAllMessagesByUserId - userhez tartozó üzenetek lekérése (szakember - szakember)!!!!
+    * getAllMessagesByUserId - userhez tartozó üzenetek lekérése
     * getAllMessages - Minden Üzenet lekérése (Admin)
-    * changeJobStatus - Munka státuszának módosítása
-    * acceptByWorker - Szakember elfogadta
-    * acceptByCustomer - Megrendelő elfogadta    
+* ratings
+    * createRating - Értékelés létrehozása
+    * getAllRatings - Összes Értékelés lekérése
+    * getRatingById - Egy Értékelés lekérése
+    * updateRatingById - Értékelés adatainak módosítása
+    * acceptRating - Értékelés "érvényesítése"
+* favorites
+    * addFavorite - Kedvenc "létrehozása"
+    * getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
+    * getFavoriteById - Egy Kedvenc lekérése
+    * deleteFavorite - Kedvenc eltávolítása
+* Images
+    * addNewImage - Kép hozzáadása
+    * deleteImage - Kép Törlése
+    * getImagesByUser - Képek lekérése UserId alapján
 
 # Business logic:
 * Regisztráció
