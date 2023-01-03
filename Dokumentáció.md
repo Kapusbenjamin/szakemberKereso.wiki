@@ -164,6 +164,13 @@
     * getAllJobTags - összes Jobtag lekérése
     * getJobTagById - Jobtagek lekérése
 * messages
+    * createMessage - Üzenet létrehozása
+    * checkMessage - Üzenet lecsekkolása
+    * getAllMessagesByUserId - userhez tartozó üzenetek lekérése (szakember - szakember)!!!!
+    * getAllMessages - Minden Üzenet lekérése (Admin)
+    * changeJobStatus - Munka státuszának módosítása
+    * acceptByWorker - Szakember elfogadta
+    * acceptByCustomer - Megrendelő elfogadta    
 
 # Business logic:
 * Regisztráció
