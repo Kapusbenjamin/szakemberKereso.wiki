@@ -101,6 +101,37 @@
     * Popup új hirdetés feladása
     * Átlag értékelés kiszámolása
 
+# DB funkciók:
+* users
+    * addNewUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben
+    * validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status)
+    * changePassword - user jelszavának módosítása (ID-alapján)
+    * updateUser - a user egyébb adatainak módosítása (ID-alapján)
+    * getUserById - userhez tartozó adatok lekérése ID alapján
+    * loginUser - User loginnál használt adatai alapján a szükséges információk visszaadása, módosítja az utolsó bejelentkezést és státuszát
+    * logoutUser - user státuszának módosítása
+    * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
+    * deleteUser - user LOGIKAI törlése
+* ads
+    * createNewAds - Új hirdetés létrehozása
+    * deleteAds - Hirdetés LOGIKAI törlése
+    * updateAds - Hirdetés módosítása
+    * getAllAds - Összes hirdetés lekérése
+    * getAdsById - Egy Hirdetés lekérése ID alapján
+    * getFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
+    * getAllNonApceeptedAds - ADMIN oldali elfogadásra váró hirdetések lekérése
+    * acceptAds - Hirdetés "érvényesítése"
+    * getAllAdsByUserId - Hirdetések lekérése UserId alapján
+* jobs
+    * createJob - Munka létrehozása
+    * deleteJob - Munka LOGIKAI törlése
+    * updateJob - Adatok módosítása
+    * getAllJobsByUserId - userhez tartozó munkák lekérése (szakember - szakember)!!!!
+    * getAllJobs - Minden munka lekérése (Admin)
+    * changeJobStatus - Munka státuszának módosítása
+    * acceptByWorker - Szakember elfogadta
+    * acceptByCustomer - Megrendelő elfogadta
+
 # Business logic:
 * Regisztráció
    * Név: max 200 karakter
