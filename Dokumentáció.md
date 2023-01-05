@@ -132,9 +132,9 @@
     * acceptByWorker - Szakember elfogadta
     * acceptByCustomer - Megrendelő elfogadta
 * companies
-    * createCompany - cég létrehozása
-    * getAllCompanies - Összes cég lekérése
-    * getCompanyById - Egy cég lekérése
+    * createCompany - cég létrehozása ✓
+    * getAllCompanies - Összes cég lekérése ✓
+    * getCompanyById - Egy cég lekérése ✓
     * updateCompanyById - cég adatainak módosítása
     * deleteCompanyById - cég LOGIKAI törlése
 * counties
