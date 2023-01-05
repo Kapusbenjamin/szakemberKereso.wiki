@@ -164,10 +164,10 @@
     * ✅ getAllJobTags - összes Jobtag lekérése
     * ✅ getJobTagById - Jobtagek lekérése
 * messages
-    * createMessage - Üzenet létrehozása
-    * checkMessage - Üzenet lecsekkolása
+    * ✅ createMessage - Üzenet létrehozása
+    * ✅ checkMessage - Üzenet lecsekkolása
     * getAllMessagesByUserId - userhez tartozó üzenetek lekérése
-    * getAllMessages - Minden Üzenet lekérése (Admin)
+    * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
 * ✅ ratings
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése
