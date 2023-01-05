@@ -176,15 +176,15 @@
        * Szét bontható két külön eljárásra
     * ✅ updateRatingById - Értékelés adatainak módosítása
     * ✅ acceptRating - Értékelés "érvényesítése"
-* favorites
-    * addFavorite - Kedvenc "létrehozása"
-    * getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
-    * getFavoriteById - Egy Kedvenc lekérése
-    * deleteFavorite - Kedvenc eltávolítása
-* Images
-    * addNewImage - Kép hozzáadása
-    * deleteImage - Kép Törlése
-    * getImagesByUser - Képek lekérése UserId alapján
+* ✅ favorites
+    * ✅ addFavorite - Kedvenc "létrehozása"
+    * ✅ getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
+    * ✅ getFavoriteById - Egy Kedvenc lekérése
+    * ✅ deleteFavorite - Kedvenc eltávolítása
+* ✅ Images
+    * ✅ addNewImage - Kép hozzáadása
+    * ✅ deleteImage - Kép Törlése
+    * ✅ getImagesByUserId - Képek lekérése UserId alapján
 
 # Business logic:
 * Regisztráció
