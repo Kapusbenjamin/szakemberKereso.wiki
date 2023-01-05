@@ -168,7 +168,7 @@
     * checkMessage - Üzenet lecsekkolása
     * getAllMessagesByUserId - userhez tartozó üzenetek lekérése
     * getAllMessages - Minden Üzenet lekérése (Admin)
-* ratings
+* ✅ ratings
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése
     * ✅ getRatingById - Egy Értékelés lekérése
