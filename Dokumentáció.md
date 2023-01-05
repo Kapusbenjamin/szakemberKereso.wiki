@@ -160,18 +160,19 @@
     * getAllStreets - Összes Utca lekérése
     * getStreetById - Egy Utca lekérése
     * updateStreetById - Utca adatainak módosítása
-* jobtags
-    * getAllJobTags - összes Jobtag lekérése
-    * getJobTagById - Jobtagek lekérése
+* ✅ jobtags
+    * ✅ getAllJobTags - összes Jobtag lekérése
+    * ✅ getJobTagById - Jobtagek lekérése
 * messages
     * createMessage - Üzenet létrehozása
     * checkMessage - Üzenet lecsekkolása
     * getAllMessagesByUserId - userhez tartozó üzenetek lekérése
     * getAllMessages - Minden Üzenet lekérése (Admin)
 * ratings
-    * createRating - Értékelés létrehozása
-    * getAllRatings - Összes Értékelés lekérése
-    * getRatingById - Egy Értékelés lekérése
+    * ✅ createRating - Értékelés létrehozása
+    * ✅ getAllRatings - Összes Értékelés lekérése
+    * ✅ getRatingById - Egy Értékelés lekérése
+    * ✅ getRatingByUserId - Értékelések lekérése User alapján
     * updateRatingById - Értékelés adatainak módosítása
     * acceptRating - Értékelés "érvényesítése"
 * favorites
