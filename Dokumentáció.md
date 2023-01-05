@@ -166,7 +166,8 @@
 * messages
     * ✅ createMessage - Üzenet létrehozása
     * ✅ checkMessage - Üzenet lecsekkolása
-    * getAllMessagesByUserId - userhez tartozó üzenetek lekérése
+    * ✅ getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
+    * getContactsByUserId - Bejelentkezett user (én) alapján lekérni az összes másik user ID-ját és nevét akivel volt üzenetváltás
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
 * ✅ ratings
     * ✅ createRating - Értékelés létrehozása
