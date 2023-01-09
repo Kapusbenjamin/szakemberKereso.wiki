@@ -1,13 +1,13 @@
 ## Kérdések
 * Hogy szúrsz be egyszerre több táblába egy eljárásból, valamint az új beszúrt adatok id-jét hogy szúrod be a főtáblába
 lastinsertid
-* Kell-e minden táblába logikai delete
+* ✅ Kell-e minden táblába logikai delete
 nem
 * Hogy kapjuk vissza a contact Usereket
 chathez message kötés
 * Ratings különszedése (eljárás getRatingByUserId)
 igen
-* ratingsbe updated on és esetleg logikai delete
-* címtábla (összevonás)
+* ✅ ratingsbe updated on és esetleg logikai delete
+* ✅ címtábla (összevonás)
 * openstreet api
 * admin oldalon minden táblába és user kiválasztás után tud mást csinálni
