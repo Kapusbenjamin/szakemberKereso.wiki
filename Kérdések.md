@@ -10,3 +10,4 @@ igen
 * ratingsbe updated on és esetleg logikai delete
 * címtábla (összevonás)
 * openstreet api
+* admin oldalon minden táblába és user kiválasztás után tud mást csinálni
