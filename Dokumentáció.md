@@ -141,20 +141,9 @@
     * getAllcounties - Összes lekérése
     * getcountiesById - Egy lekérése
 * cities
-    * getAllcounties - Összes lekérése
-    * getcountiesById - Egy lekérése
     * (külső forrás https://www.turabazis.hu/telepules_lista )
 * Streets
-    * createStreet - Utca létrehozása
-    * getAllStreets - Összes Utca lekérése
-    * getStreetById - Egy Utca lekérése
-    * updateStreetById - Utca adatainak módosítása
     * https://data2.openstreetmap.hu/utcanev.php?utcanevek=Moh%C3%A1cs
-* Streetnames ????
-    * createStreet - Utca létrehozása
-    * getAllStreets - Összes Utca lekérése
-    * getStreetById - Egy Utca lekérése
-    * updateStreetById - Utca adatainak módosítása
 * adresses
     * createStreet - Utca létrehozása
     * getAllStreets - Összes Utca lekérése
