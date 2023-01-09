@@ -136,19 +136,18 @@
     * ✅ getAllCompanies - Összes cég lekérése
     * ✅ getCompanyById - Egy cég lekérése
     * ✅ updateCompanyById - cég adatainak módosítása
-    * ✅ deleteCompanyById - cég LOGIKAI törlése
+    * ✅ deleteCompanyById - cég törlése
 * counties
-    * getAllcounties - Összes lekérése
-    * getcountiesById - Egy lekérése
+    * ✅ getAllCounties - Összes lekérése
 * cities
     * (külső forrás https://www.turabazis.hu/telepules_lista )
 * Streets
     * https://data2.openstreetmap.hu/utcanev.php?utcanevek=Moh%C3%A1cs
 * adresses
-    * createStreet - Utca létrehozása
-    * getAllStreets - Összes Utca lekérése
-    * getStreetById - Egy Utca lekérése
-    * updateStreetById - Utca adatainak módosítása
+    * ✅ createAddress - Új cím hozzáadása
+    * ✅ getAddressById - Cím lekérése id alapján
+    * ✅ updateAddressById - Cím módosítása id alapján
+    * ✅ deleteAddressById - Cím törlése
 * ✅ jobtags
     * ✅ getAllJobTags - összes Jobtag lekérése
     * ✅ getJobTagById - Jobtagek lekérése
@@ -166,6 +165,7 @@
     * ✅ getRatingByRatinged - Értékelések lekérése User (értékelt) alapján 
     * ✅ updateRatingById - Értékelés adatainak módosítása
     * ✅ acceptRating - Értékelés "érvényesítése"
+    * ✅ deleteRatingById - Értékelés LOGIKAI törlése 
 * ✅ favorites
     * ✅ addFavorite - Kedvenc "létrehozása"
     * ✅ getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
