@@ -7,3 +7,4 @@ nem
 chathez message kötés
 * Ratings különszedése (eljárás getRatingByUserId)
 igen
+* címtábla (összevonás)
