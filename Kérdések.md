@@ -5,7 +5,7 @@ lastinsertid
 nem
 * Hogy kapjuk vissza a contact Usereket
 chathez message kötés
-* Ratings különszedése (eljárás getRatingByUserId)
+* ✅ Ratings különszedése (eljárás getRatingByUserId)
 igen
 * ✅ ratingsbe updated on és esetleg logikai delete
 * ✅ címtábla (összevonás)
