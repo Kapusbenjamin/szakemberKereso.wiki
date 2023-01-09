@@ -162,8 +162,8 @@
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése
     * ✅ getRatingById - Egy Értékelés lekérése
-    * ✅ getRatingByUserId - Értékelések lekérése User (értékelt-értékelő) alapján 
-       * Szét bontható két külön eljárásra
+    * ✅ getRatingByRatinger - Értékelések lekérése User (értékelő) alapján 
+    * ✅ getRatingByRatinged - Értékelések lekérése User (értékelt) alapján 
     * ✅ updateRatingById - Értékelés adatainak módosítása
     * ✅ acceptRating - Értékelés "érvényesítése"
 * ✅ favorites
