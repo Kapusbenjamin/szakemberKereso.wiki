@@ -11,3 +11,5 @@ igen
 * ✅ címtábla (összevonás)
 * openstreet api
 * admin oldalon minden táblába és user kiválasztás után tud mást csinálni
+
+* createAddress paraméter NULL probléma ("" és 0-t ír be)
