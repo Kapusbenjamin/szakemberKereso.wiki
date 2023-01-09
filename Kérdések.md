@@ -7,4 +7,6 @@ nem
 chathez message kötés
 * Ratings különszedése (eljárás getRatingByUserId)
 igen
+* ratingsbe updated on és esetleg logikai delete
 * címtábla (összevonás)
+* openstreet api
