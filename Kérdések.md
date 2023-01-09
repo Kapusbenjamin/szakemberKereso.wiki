@@ -2,6 +2,8 @@
 * Hogy szúrsz be egyszerre több táblába egy eljárásból, valamint az új beszúrt adatok id-jét hogy szúrod be a főtáblába
 lastinsertid
 * Kell-e minden táblába logikai delete
+nem
 * Hogy kapjuk vissza a contact Usereket
 chathez message kötés
 * Ratings különszedése (eljárás getRatingByUserId)
+igen
