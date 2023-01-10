@@ -103,7 +103,7 @@
 
 # DB funkciók:
 * users
-    * addNewUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben
+    * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben
     * validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status)
     * changePassword - user jelszavának módosítása (ID-alapján)
     * updateUser - a user egyébb adatainak módosítása (ID-alapján)
