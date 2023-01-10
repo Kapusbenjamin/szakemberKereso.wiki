@@ -124,13 +124,13 @@
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
 * jobs
     * createJob - Munka létrehozása
-    * deleteJob - Munka LOGIKAI törlése
+    * ✅ deleteJob - Munka LOGIKAI törlése
     * updateJob - Adatok módosítása
     * getAllJobsByUserId - userhez tartozó munkák lekérése (szakember - szakember)!!!!
-    * getAllJobs - Minden munka lekérése (Admin)
-    * changeJobStatus - Munka státuszának módosítása
-    * acceptByWorker - Szakember elfogadta
-    * acceptByCustomer - Megrendelő elfogadta
+    * ✅ getAllJobs - Minden munka lekérése (Admin)
+    * ✅ changeJobStatus - Munka státuszának módosítása
+    * ✅ acceptByWorker - Szakember elfogadta
+    * ✅ acceptByCustomer - Megrendelő elfogadta
 * ✅ companies
     * ✅ createCompany - cég létrehozása
     * ✅ getAllCompanies - Összes cég lekérése
