@@ -1,4 +1,5 @@
 * Görgetésre oldalról beúszó dolgok: https://www.youtube.com/watch?v=T33NN_pPeNI
+* Angular placeholder ha nincs kép
 * Navbar 
 ![navbarPNG](https://user-images.githubusercontent.com/102282558/209357488-deb938a4-7ca5-4837-8200-bd10ba893635.PNG)
 * Keresés
