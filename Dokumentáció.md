@@ -104,8 +104,8 @@
 
 # DB funkciók:
 * users (Logikai)
-    * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben
-    * validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status)
+    * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben (❗ beszúrás address táblába is)
+    * validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status módosítás)
     * changePassword - user jelszavának módosítása (ID-alapján)
     * updateUser - a user egyébb adatainak módosítása (ID-alapján)
     * getUserById - userhez tartozó adatok lekérése ID alapján
@@ -114,14 +114,15 @@
     * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
     * deleteUser - user LOGIKAI törlése
 * ads (Logikai,elfogadás)
-    * createNewAds - Új hirdetés létrehozása
+    * createNewAds - Új hirdetés létrehozása (szakember által)
     * deleteAds - Hirdetés LOGIKAI törlése
     * updateAds - Hirdetés módosítása
-    * getAllAds - Összes hirdetés lekérése
+    * getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
+    * getAllAds - Összes hirdetés lekérése (admin)
     * getAdsById - Egy Hirdetés lekérése ID alapján
     * getFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
-    * getAllNonApceeptedAds - ADMIN oldali elfogadásra váró hirdetések lekérése
-    * acceptAds - Hirdetés "érvényesítése"
+    * getAllNonApceeptedAds - Elfogadásra váró hirdetések lekérése (Admin)
+    * acceptAds - Hirdetés "érvényesítése" (Admin)
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
 * jobs (Logikai)
     * createJob - Munka létrehozása (Megrendelő hozza létre)
