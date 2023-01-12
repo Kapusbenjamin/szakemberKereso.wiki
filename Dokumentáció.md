@@ -114,15 +114,15 @@
     * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
     * deleteUser - user LOGIKAI törlése
 * ads (Logikai,elfogadás)
-    * createNewAds - Új hirdetés létrehozása (szakember által)
-    * deleteAds - Hirdetés LOGIKAI törlése
+    * ✅ createNewAds - Új hirdetés létrehozása (szakember által)
+    * ✅ deleteAds - Hirdetés LOGIKAI törlése
     * updateAds - Hirdetés módosítása
     * getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
     * getAllAds - Összes hirdetés lekérése (Admin)
     * getAdsById - Egy Hirdetés lekérése ID alapján
     * getFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
     * getAllNonApceeptedAds - Elfogadásra váró hirdetések lekérése (Admin)
-    * acceptAds - Hirdetés "érvényesítése" (Admin)
+    * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
 * ✅ jobs (Logikai)
     * ✅ createJob - Munka létrehozása (Megrendelő hozza létre)
