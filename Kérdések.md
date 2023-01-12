@@ -14,3 +14,4 @@ igen
 
 * createAddress paraméter NULL probléma ("" és 0-t ír be)
 * A szürések inkább adatbázis szinten legyenek megoldva, vagy kisseb dolgokra lehet-e/érdemes backend szinten foglalkozni (Munka el van-e fogadva, vagy nincsen a szakember által)
+* Loginnál, milyen adatokat szokás vissza adni DB-ből
