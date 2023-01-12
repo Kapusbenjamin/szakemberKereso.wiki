@@ -1,3 +1,4 @@
+❗ ✅ ❌
 ## DB-terv
 [SzakemberKeresoDB.sql](https://github.com/Kapusbenjamin/szakemberKereso/blob/main/SzakemberKeresoDB.sql)
 ## Tartalomlista
