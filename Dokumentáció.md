@@ -157,15 +157,15 @@
     * ✅ getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
     * getContactsByUserId - Bejelentkezett user (én) alapján lekérni az összes másik user ID-ját és nevét akivel volt üzenetváltás
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
-* ✅ ratings (logikai)
+* ✅ ratings (logikai) 
     * ✅ createRating - Értékelés létrehozása
-    * ✅ getAllRatings - Összes Értékelés lekérése
+    * ✅ getAllRatings - Összes Értékelés lekérése (Admin)
     * ✅ getRatingById - Egy Értékelés lekérése
-    * ✅ getRatingByRatinger - Értékelések lekérése User (értékelő) alapján 
-    * ✅ getRatingByRatinged - Értékelések lekérése User (értékelt) alapján 
+    * ✅ getAllRatingsByRatinger - Értékelések lekérése User (értékelő) alapján
+    * ✅ getAllRatinsgByRatinged - Értékelések lekérése User (értékelt) alapján
     * ✅ updateRatingById - Értékelés adatainak módosítása
-    * ✅ acceptRating - Értékelés "érvényesítése"
-    * ✅ deleteRatingById - Értékelés LOGIKAI törlése 
+    * ✅ acceptRating - Értékelés "érvényesítése" (Admin)
+    * ✅ deleteRatingById - Értékelés LOGIKAI törlése
 * ✅ favorites
     * ✅ addFavorite - Kedvenc "létrehozása"
     * ✅ getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
@@ -174,7 +174,11 @@
 * ✅ Images
     * ✅ addNewImage - Kép hozzáadása
     * ✅ deleteImage - Kép Törlése
-    * ✅ getImagesByUserId - Képek lekérése UserId alapján
+    * getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
+    * ✅ getImagesByUserId - Képek lekérése UserId alapján (User saját képei)
+    * getAllImages - Összes Kép lekérése (Admin)
+    * acceptImage - kép érvényesítése (Admin)
+    * getAllNotAcceptedImages - Összes elfogadásra váró kép lekérése (Admin)
 
 # Business logic:
 * Regisztráció
