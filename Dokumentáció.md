@@ -117,7 +117,7 @@
     * ✅ createNewAds - Új hirdetés létrehozása (szakember által)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
     * updateAds - Hirdetés módosítása
-    * getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
+    * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
     * getAllAds - Összes hirdetés lekérése (Admin)
     * getAdsById - Egy Hirdetés lekérése ID alapján
     * getFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
