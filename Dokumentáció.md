@@ -102,7 +102,7 @@
     * Átlag értékelés kiszámolása
 
 # DB funkciók:
-* users
+* users (Logikai)
     * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben
     * validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status)
     * changePassword - user jelszavának módosítása (ID-alapján)
@@ -112,7 +112,7 @@
     * logoutUser - user státuszának módosítása
     * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
     * deleteUser - user LOGIKAI törlése
-* ads
+* ads (Logikai)
     * createNewAds - Új hirdetés létrehozása
     * deleteAds - Hirdetés LOGIKAI törlése
     * updateAds - Hirdetés módosítása
@@ -122,7 +122,7 @@
     * getAllNonApceeptedAds - ADMIN oldali elfogadásra váró hirdetések lekérése
     * acceptAds - Hirdetés "érvényesítése"
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
-* jobs
+* jobs (Logikai)
     * createJob - Munka létrehozása
     * ✅ deleteJob - Munka LOGIKAI törlése
     * updateJob - Adatok módosítása
@@ -157,7 +157,7 @@
     * ✅ getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
     * getContactsByUserId - Bejelentkezett user (én) alapján lekérni az összes másik user ID-ját és nevét akivel volt üzenetváltás
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
-* ✅ ratings
+* ✅ ratings (logikai)
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése
     * ✅ getRatingById - Egy Értékelés lekérése
