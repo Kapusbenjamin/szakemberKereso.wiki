@@ -120,7 +120,7 @@
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
     * ✅ getAllAds - Összes hirdetés lekérése (Admin)
     * ✅ getAdsById - Egy Hirdetés lekérése ID alapján
-    * getFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
+    * getFilteredAds (?) - Hirdetések lekérése szűrési feltételeknek megfelelően
     * getAllNonAcceptedAds - Elfogadásra váró hirdetések lekérése (Admin)
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
