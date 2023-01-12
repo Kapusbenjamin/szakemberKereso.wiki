@@ -166,7 +166,7 @@
       (❗ Ha, a user aki értékelt láthatja az elfogadásra váró értékeléseket, akkor itt módosítani kell az eljárást)
     * ✅ getAllRatingsByRatinged - Értékelések lekérése User (értékelt) alapján 
     * ✅ updateRatingById - Értékelés adatainak módosítása
-    * getAllNotAcceptedRatings - Minden nem elfogadott értékelés lekérése (Admin)
+    * ✅ getAllNotAcceptedRatings - Minden nem elfogadott értékelés lekérése (Admin)
     * ✅ acceptRating - Értékelés "érvényesítése" (Admin)
     * ✅ deleteRatingById - Értékelés LOGIKAI törlése
 * ✅ favorites
