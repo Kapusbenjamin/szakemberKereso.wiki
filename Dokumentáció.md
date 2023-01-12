@@ -124,7 +124,7 @@
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
 * jobs (Logikai)
     * createJob - Munka létrehozása
-    * ✅ deleteJob - Munka LOGIKAI törlése
+    * ✅ deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
     * updateJob - Adatok módosítása
     * getAllJobsByUserId - userhez tartozó munkák lekérése (szakember - szakember)!!!!
     * ✅ getAllJobs - Minden munka lekérése (Admin)
