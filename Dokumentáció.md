@@ -177,7 +177,7 @@
     * ✅ addNewImage - Kép hozzáadása
     * ✅ deleteImage - Kép Törlése
     * getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
-    * ✅ getImagesByUserId - Képek lekérése UserId alapján (User saját képei)
+    * ✅ getImagesByUserId - Képek lekérése UserId alapján (szakember saját képei)
     * ✅ getAllImages - Összes Kép lekérése (Admin)
     * acceptImage - kép érvényesítése (Admin)
     * getAllNotAcceptedImages - Összes elfogadásra váró kép lekérése (Admin)
