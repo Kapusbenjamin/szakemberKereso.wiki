@@ -15,3 +15,4 @@ igen
 * createAddress paraméter NULL probléma ("" és 0-t ír be) (✅ SQL-ből meghívva a kínánt eredmény történik)
 * A szürések inkább adatbázis szinten legyenek megoldva, vagy kisseb dolgokra lehet-e/érdemes backend szinten foglalkozni (Munka el van-e fogadva, vagy nincsen a szakember által)
 * Loginnál, milyen adatokat szokás vissza adni DB-ből
+* User eljárások, más táblákhoz kapcsolódó updatek/létrehozás, egy eljárásból valósuljanak meg, vagy több meghívott eljárás oldja meg
