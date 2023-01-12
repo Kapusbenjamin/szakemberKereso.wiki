@@ -12,6 +12,6 @@ igen
 * openstreet api
 * admin oldalon minden táblába és user kiválasztás után tud mást csinálni
 
-* createAddress paraméter NULL probléma ("" és 0-t ír be)
+* createAddress paraméter NULL probléma ("" és 0-t ír be) (✅ SQL-ből meghívva a kínánt eredmény történik)
 * A szürések inkább adatbázis szinten legyenek megoldva, vagy kisseb dolgokra lehet-e/érdemes backend szinten foglalkozni (Munka el van-e fogadva, vagy nincsen a szakember által)
 * Loginnál, milyen adatokat szokás vissza adni DB-ből
