@@ -124,7 +124,7 @@
     * getAllNonApceeptedAds - Elfogadásra váró hirdetések lekérése (Admin)
     * acceptAds - Hirdetés "érvényesítése" (Admin)
     * getAllAdsByUserId - Hirdetések lekérése UserId alapján
-* jobs (Logikai)
+* ✅ jobs (Logikai)
     * ✅ createJob - Munka létrehozása (Megrendelő hozza létre)
     * ✅ deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
     * ✅ updateJobByWorker - Munka módosítása szakember részről (végösszeg, megrendelő engedélyét módosítja)
