@@ -163,7 +163,7 @@
     * ✅ getAllRatings - Összes Értékelés lekérése (Admin)
     * ✅ getRatingById - Egy Értékelés lekérése
     * ✅ getAllRatingsByRatinger - Értékelések lekérése User (értékelő) alapján
-    * ✅ getAllRatinsgByRatinged - Értékelések lekérése User (értékelt) alapján
+    * ✅ getAllRatingsByRatinged - Értékelések lekérése User (értékelt) alapján
     * ✅ updateRatingById - Értékelés adatainak módosítása
     * ✅ acceptRating - Értékelés "érvényesítése" (Admin)
     * ✅ deleteRatingById - Értékelés LOGIKAI törlése
