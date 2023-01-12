@@ -104,19 +104,18 @@
 
 # DB funkciók:
 * users (Logikai) ❗ job_tag kiszervezve
-    * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben (❗ beszúrás address táblába is)
+    * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben (❗ beszúrás address táblába is, szakembereknél jobs_tags)
     * ✅ validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status módosítás)
     * changePassword - user jelszavának módosítása (ID-alapján)
-    * updateUser - a user alap adatainak módosítása (ID-alapján, e-mail, telefonszám, firstname, lastname)
-    * 
+    * ✅ updateUser - a user alap adatainak módosítása (ID-alapján, e-mail, telefonszám, firstname, lastname)
     * getUserById - userhez tartozó adatok lekérése ID alapján
     * ✅ getAllUsers - Összes User lekérése (Admin) 
     * loginUser - User loginnál használt adatai alapján a szükséges információk visszaadása, módosítja az utolsó bejelentkezést és státuszát
     * logoutUser - user státuszának módosítása
     * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
-    * deleteUser - user LOGIKAI törlése
+    * ✅ deleteUser - user LOGIKAI törlése
 * ads (Logikai,elfogadás) - ❗ countiy_id kiszervezve
-    * ✅ createNewAds - Új hirdetés létrehozása (szakember által)
+    * ✅ createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
     * ✅ updateAds - Hirdetés módosítása
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
