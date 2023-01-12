@@ -127,8 +127,8 @@
     * createJob - Munka létrehozása
     * ✅ deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
     * updateJob - Adatok módosítása
-    * getAllJobsByCustomer - Minden adott megrenelőhöz köthető munka lekérése
-    * getAllJobsByWorker - Minden adott szakemberhet tartozó munka lekérése
+    * getAllJobsByCustomer - Minden adott megrendelőhöz köthető munka lekérése
+    * getAllJobsByWorker - Minden adott szakemberhez tartozó munka lekérése
     * ✅ getAllJobs - Minden munka lekérése (Admin)
     * ✅ changeJobStatus - Munka státuszának módosítása
     * ✅ acceptByWorker - Szakember elfogadta
