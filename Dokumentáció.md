@@ -166,6 +166,7 @@
       (❗ Ha, a user aki értékelt láthatja az elfogadásra váró értékeléseket, akkor itt módosítani kell az eljárást)
     * ✅ getAllRatingsByRatinged - Értékelések lekérése User (értékelt) alapján 
     * ✅ updateRatingById - Értékelés adatainak módosítása
+    * getAllNotAcceptedRatings - Minden nem elfogadott értékelés lekérése (Admin)
     * ✅ acceptRating - Értékelés "érvényesítése" (Admin)
     * ✅ deleteRatingById - Értékelés LOGIKAI törlése
 * ✅ favorites
@@ -179,7 +180,7 @@
     * getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
     * ✅ getImagesByUserId - Képek lekérése UserId alapján (szakember saját képei)
     * ✅ getAllImages - Összes Kép lekérése (Admin)
-    * acceptImage - kép érvényesítése (Admin)
+    * ✅ acceptImage - kép érvényesítése (Admin)
     * getAllNotAcceptedImages - Összes elfogadásra váró kép lekérése (Admin)
 
 # Business logic:
