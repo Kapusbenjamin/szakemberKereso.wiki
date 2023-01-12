@@ -112,7 +112,7 @@
     * logoutUser - user státuszának módosítása
     * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
     * deleteUser - user LOGIKAI törlése
-* ads (Logikai)
+* ads (Logikai,elfogadás)
     * createNewAds - Új hirdetés létrehozása
     * deleteAds - Hirdetés LOGIKAI törlése
     * updateAds - Hirdetés módosítása
@@ -157,7 +157,7 @@
     * ✅ getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
     * getContactsByUserId - Bejelentkezett user (én) alapján lekérni az összes másik user ID-ját és nevét akivel volt üzenetváltás
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
-* ✅ ratings (logikai) 
+* ✅ ratings (logikai,elfogadás) 
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése (Admin)
     * ✅ getRatingById - Egy Értékelés lekérése
@@ -171,7 +171,7 @@
     * ✅ getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
     * ✅ getFavoriteById - Egy Kedvenc lekérése
     * ✅ deleteFavorite - Kedvenc eltávolítása
-* ✅ Images
+* ✅ Images (elfogadás)
     * ✅ addNewImage - Kép hozzáadása
     * ✅ deleteImage - Kép Törlése
     * getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
