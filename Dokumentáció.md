@@ -123,7 +123,7 @@
     * getFilteredAds (?) - Hirdetések lekérése szűrési feltételeknek megfelelően
     * ✅ getAllNonAcceptedAds - Elfogadásra váró hirdetések lekérése (Admin)
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
-    * getAllAdsByUserId - Hirdetések lekérése UserId alapján
+    * getAllAdsByUserId - Hirdetések lekérése UserId alapján (nem törölt, nem elfogadott is)
 * ✅ jobs (Logikai)
     * ✅ createJob - Munka létrehozása (Megrendelő hozza létre)
     * ✅ deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
