@@ -114,8 +114,12 @@
     * ✅ logoutUser - user státuszának módosítása
     * ❗ changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
     * ✅ deleteUser - user LOGIKAI törlése
+    * 
 * users_jobs ❗
-    *
+    * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember)
+    * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember)
+    * ✅ getAllJobsByUser - egy user összes szakmájának lekérése (szakember)
+    * (Update nem szükséges update = meglévő törlése új hozzáadása)
 * ads (Logikai,elfogadás) - ❗ countiy_id kiszervezve
     * ❗ ❌ createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
@@ -128,7 +132,10 @@
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
     * ✅ getAllAdsByUserId - Hirdetések lekérése UserId alapján (nem törölt, nem elfogadott is)
 * ads_counties ❗
-    *
+    * ✅ addCountyToAd - Megye kapcsolat létrehozása az ads_counties táblában (Megye hozzáadaása a hirdetéshez)
+    * ✅ deleteCountyFromAd - Megye kapcsolat az ads_counties táblából (Megye törlése a hirdetésből)
+    * ✅ getAllCountiesByAd - Egy hirdetéshez tartozó megyék lekérése
+    * (update nem szükséges)
 * ✅ jobs (Logikai)
     * ✅ createJob - Munka létrehozása (Megrendelő hozza létre)
     * ✅ deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
