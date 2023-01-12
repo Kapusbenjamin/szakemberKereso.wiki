@@ -117,9 +117,9 @@
 * users_jobs ❗
     *
 * ads (Logikai,elfogadás) - ❗ countiy_id kiszervezve
-    * ❗ createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
+    * ❗ ❌ createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
-    * ❗ updateAds - Hirdetés módosítása
+    * ❗ ❌ updateAds - Hirdetés módosítása
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
     * ✅ getAllAds - Összes hirdetés lekérése (Admin)
     * ✅ getAdsById - Egy Hirdetés lekérése ID alapján
