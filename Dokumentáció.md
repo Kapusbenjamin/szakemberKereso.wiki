@@ -126,7 +126,8 @@
 * jobs (Logikai)
     * createJob - Munka létrehozása
     * ✅ deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
-    * updateJob - Adatok módosítása
+    * updateJobByWorker - Munka módosítása szakember részről (végösszeg, megrendelő engedélyét módosítja)
+    * updateJobByCustomer - Munka módosítása megrendelői részről (munka leírás, szakember engedélyét módosítja)
     * ✅ getAllJobsByCustomer - Minden adott megrendelőhöz köthető munka lekérése
     * ✅ getAllJobsByWorker - Minden adott szakemberhez tartozó munka lekérése
     * ✅ getAllJobs - Minden munka lekérése (Admin)
