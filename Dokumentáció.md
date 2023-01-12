@@ -109,7 +109,7 @@
     * changePassword - user jelszavának módosítása (ID-alapján)
     * updateUser - a user egyébb adatainak módosítása (ID-alapján)
     * getUserById - userhez tartozó adatok lekérése ID alapján
-    * getAllUsers - Összes User lekérése (Admin) 
+    * ✅ getAllUsers - Összes User lekérése (Admin) 
     * loginUser - User loginnál használt adatai alapján a szükséges információk visszaadása, módosítja az utolsó bejelentkezést és státuszát
     * logoutUser - user státuszának módosítása
     * changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
