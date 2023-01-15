@@ -111,7 +111,7 @@
     * ✅ updateUser - a user alap adatainak módosítása (ID-alapján, e-mail, telefonszám, firstname, lastname)
     * ✅ getUserById - userhez tartozó adatok lekérése ID alapján
     * ✅ getAllUsers - Összes User lekérése (Admin) 
-    * (?) loginUser - User loginnál használt adatai alapján a szükséges információk visszaadása, módosítja az utolsó bejelentkezést és státuszát
+    * ❗ ✅ (?) loginUser - User loginnál használt adatai alapján a szükséges információk visszaadása, módosítja az utolsó bejelentkezést és státuszát
     * ✅ logoutUser - user státuszának módosítása
     * ✅ changeAccess - alap User szakemberré változtatása, szakember adatok módosítása
     * ✅ deleteUser - user LOGIKAI törlése
