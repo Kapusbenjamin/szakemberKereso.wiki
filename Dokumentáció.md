@@ -120,7 +120,7 @@
     * ✅ getAllJobsByUser - egy user összes szakmájának lekérése (szakember)
     * (Update nem szükséges update = meglévő törlése új hozzáadása)
 * ads (Logikai,elfogadás) - ❗ countiy_id kiszervezve
-    * ❗ ✅  createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
+    * ✅  createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
     * ✅ updateAds - Hirdetés módosítása
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
