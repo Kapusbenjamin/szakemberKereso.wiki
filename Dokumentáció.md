@@ -103,7 +103,7 @@
     * Átlag értékelés kiszámolása
 
 # DB funkciók:
-* users (Logikai) ❗ job_tag kiszervezve
+* users (Logikai)
     * ✅ createUserWorker - regisztrációnál az adakokkal létrehoz Szakember szintű felhasználót
     * ✅ createUser - regisztrációnál az adakokkal létrehoz megrendelői szintű felhasználót
     * ✅ validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status módosítás)
@@ -120,7 +120,7 @@
     * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember)
     * ✅ getAllJobsByUser - egy user összes szakmájának lekérése (szakember)
     * (Update nem szükséges update = meglévő törlése új hozzáadása)
-* ads (Logikai,elfogadás) - ❗ countiy_id kiszervezve
+* ads (Logikai,elfogadás)
     * ✅  createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
     * ✅ updateAds - Hirdetés módosítása
