@@ -104,7 +104,8 @@
 
 # DB funkciók:
 * users (Logikai) ❗ job_tag kiszervezve
-    * createUser - regisztrációnál az adakokkal létrehoz egy rekordot a db-ben (❗ beszúrás address táblába is, szakembereknél jobs_tags)
+    * ✅ createUserWorker - regisztrációnál az adakokkal létrehoz Szakember szintű felhasználót
+    * ✅ createUser - regisztrációnál az adakokkal létrehoz megrendelői szintű felhasználót
     * ✅ validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status módosítás)
     * ✅ changePassword - user jelszavának módosítása (ID-alapján)
     * ✅ updateUser - a user alap adatainak módosítása (ID-alapján, e-mail, telefonszám, firstname, lastname)
