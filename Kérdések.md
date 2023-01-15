@@ -18,3 +18,4 @@ igen
 * User eljárások, más táblákhoz kapcsolódó updatek/létrehozás, egy eljárásból valósuljanak meg, vagy több meghívott eljárás oldja meg
 * mi kell a dokumentációba, hogyan nézzen ki?
 * eljárásba SELECT LAST_INSERT_ID() INTO last_id_out; kimenő paraméterként, vagy csak simán select, vagy function return?
+* createUser-t hogy érdemes megcsinálni
