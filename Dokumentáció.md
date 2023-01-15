@@ -123,7 +123,7 @@
 * ads (Logikai,elfogadás) - ❗ countiy_id kiszervezve
     * ❗ ✅  createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
-    * ❗ ✅ updateAds - Hirdetés módosítása
+    * ✅ updateAds - Hirdetés módosítása
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
     * ✅ getAllAds - Összes hirdetés lekérése (Admin)
     * ✅ getAdsById - Egy Hirdetés lekérése ID alapján
@@ -131,7 +131,7 @@
     * ✅ getAllNonAcceptedAds - Elfogadásra váró hirdetések lekérése (Admin)
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
     * ✅ getAllAdsByUserId - Hirdetések lekérése UserId alapján (nem törölt, nem elfogadott is)
-* ads_counties ❗
+* ads_counties ✅
     * ✅ addCountyToAd - Megye kapcsolat létrehozása az ads_counties táblában (Megye hozzáadaása a hirdetéshez)
     * ✅ deleteCountyFromAd - Megye kapcsolat az ads_counties táblából (Megye törlése a hirdetésből)
     * ✅ getAllCountiesByAd - Egy hirdetéshez tartozó megyék lekérése
@@ -208,5 +208,9 @@
    * Üres mező
    * Már meglévő feltételek teljesülése
 * Leírások max 2000 karakter
+* Egy hirdetéshez tartozhat egy job_tag és több County
+   * Egy hirdetéshez többször, nem adható hozzá ugyan az a county
+* Egy Userhez tartozhat több foglalkozás
+   * Egy Userhez tartozhat több job_tag
 
 > Naptár a szakembereknek mikor dolgoznak
