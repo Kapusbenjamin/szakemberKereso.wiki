@@ -112,7 +112,7 @@
     * ✅ getAllUsers - Összes User lekérése (Admin) 
     * (?) loginUser - User loginnál használt adatai alapján a szükséges információk visszaadása, módosítja az utolsó bejelentkezést és státuszát
     * ✅ logoutUser - user státuszának módosítása
-    * ❗ changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
+    * ✅ changeAccess - alap User szakemberré változtatása, szakember adatok módosítása
     * ✅ deleteUser - user LOGIKAI törlése
 * users_jobs ✅
     * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember)
