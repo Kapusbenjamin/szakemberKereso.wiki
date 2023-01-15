@@ -114,7 +114,7 @@
     * ✅ logoutUser - user státuszának módosítása
     * ❗ changeAcces - alap User szakemberré változtatása, szakember adatok módosítása
     * ✅ deleteUser - user LOGIKAI törlése
-* users_jobs ❗
+* users_jobs ✅
     * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember)
     * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember)
     * ✅ getAllJobsByUser - egy user összes szakmájának lekérése (szakember)
