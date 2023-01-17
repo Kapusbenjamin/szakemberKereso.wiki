@@ -129,6 +129,7 @@
     * ✅ getAdsById - Egy Hirdetés lekérése ID alapján
     * getJobFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
     * getCountyFilteredAds - Hirdetések lekérése szűrési feltételeknek megfelelően
+    * getFilteredAds
     * ✅ getAllNonAcceptedAds - Elfogadásra váró hirdetések lekérése (Admin)
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
     * ✅ getAllAdsByUserId - Hirdetések lekérése UserId alapján (nem törölt, nem elfogadott is)
