@@ -170,12 +170,13 @@
 * ✅ jobtags
     * ✅ getAllJobTags - összes Jobtag lekérése
     * ✅ getJobTagById - Jobtagek lekérése
-* messages
+* messages ❗❗❗❗❗❗❗ (chats)
     * ✅ createMessage - Üzenet létrehozása
     * ✅ checkMessage - Üzenet lecsekkolása
     * ✅ getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
     * getContactsByUserId - Bejelentkezett user (én) alapján lekérni az összes másik user ID-ját és nevét akivel volt üzenetváltás
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
+* chats ❗❗❗❗❗❗
 * ✅ ratings (logikai,elfogadás)
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése (Admin)
