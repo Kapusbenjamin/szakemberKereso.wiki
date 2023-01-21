@@ -177,6 +177,8 @@
     * getContactsByUserId - Bejelentkezett user (én) alapján lekérni az összes másik user ID-ját és nevét akivel volt üzenetváltás
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
 * chats ❗❗❗❗❗❗
+    * createChat - Chat létrehozása 2 user között, csak ha még nincs
+    * getAllChatsByUserId - Chatek lekérése ami 1 userhez köthető
 * ✅ ratings (logikai,elfogadás)
     * ✅ createRating - Értékelés létrehozása
     * ✅ getAllRatings - Összes Értékelés lekérése (Admin)
