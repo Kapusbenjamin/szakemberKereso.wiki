@@ -202,6 +202,28 @@
     * ✅ getAllImages - Összes Kép lekérése (Admin)
     * ✅ acceptImage - kép érvényesítése (Admin)
     * ✅ getAllNotAcceptedImages - Összes elfogadásra váró kép lekérése (Admin)
+* ✅ Mindenhez:
+    * ✅ integerToNull - a backendről kapott -1-et NULL-ra alakítja
+    * ✅ stringToNull - a backendről kapott üres ""-et NULL-ra alakítja
+
+* End-pointok:
+    * addresses:
+        * ✅ getAddressById
+        * ✅ createAddress
+        * ✅ deleteAddressById
+        * ✅ updateAddressById 
+    * users (Logikai)
+        * createUserWorker
+        * createUser
+        * validateEmail
+        * changePassword
+        * updateUser
+        * ✅ getUserById
+        * getAllUsers
+        * loginUser
+        * logoutUser
+        * changeAccess
+        * deleteUser
 
 # Business logic:
 * Regisztráció
