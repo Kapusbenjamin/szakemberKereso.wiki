@@ -18,3 +18,4 @@ igen
 * ✅ mi kell a dokumentációba, hogyan nézzen ki?
 * ✅ eljárásba SELECT LAST_INSERT_ID() INTO last_id_out; kimenő paraméterként, vagy csak simán select, vagy function return? ha lehet egy eljárásban csináljuk
 * ✅ createUser-t hogy érdemes megcsinálni
+* endpointoknál logoutUser vagy logoutUser/{id} legyen? (tehát jsonben küldjük az adatokat vagy lehet láthatóan címsorban is)
