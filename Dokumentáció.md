@@ -219,8 +219,8 @@
         * changePassword
         * updateUser
         * ✅ getUserById
-        * getAllUsers
-        * loginUser
+        * ✅ getAllUsers
+        * ❗ loginUser
         * logoutUser
         * changeAccess
         * deleteUser
