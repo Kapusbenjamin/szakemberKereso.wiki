@@ -121,7 +121,7 @@
     * ✅ getAllJobsByUser - egy user összes szakmájának lekérése (szakember)
     * (Update nem szükséges update = meglévő törlése új hozzáadása)
 * ads (Logikai,elfogadás)
-    * ✅  createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
+    * ✅ createNewAds - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
     * ✅ deleteAds - Hirdetés LOGIKAI törlése
     * ✅ updateAds - Hirdetés módosítása
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
@@ -220,10 +220,10 @@
         * updateUser
         * ✅ getUserById
         * ✅ getAllUsers
-        * ❗ loginUser
-        * logoutUser
-        * changeAccess
-        * deleteUser
+        * ✅ loginUser
+        * ✅ logoutUser
+        * ✅ changeAccess
+        * ✅ deleteUser
 
 # Business logic:
 * Regisztráció
