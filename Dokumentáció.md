@@ -106,7 +106,7 @@
 * users (Logikai)
     * ✅ createUserWorker - regisztrációnál az adakokkal létrehoz Szakember szintű felhasználót
     * ✅ createUser - regisztrációnál az adakokkal létrehoz megrendelői szintű felhasználót
-    * ✅ validateEmail - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban (status módosítás)
+    * ✅ validateEmailByToken - a felhasználó címére kiküldött validációs linket érvényesíti az adatbázisban a generált token alapján, majd ha érvényes NULL-ra állítja a tokent és a lejárati időt is (status módosítás)
     * ✅ changePassword - user jelszavának módosítása (ID-alapján)
     * ✅ updateUser - a user alap adatainak módosítása (ID-alapján, e-mail, telefonszám, firstname, lastname)
     * ✅ getUserById - userhez tartozó adatok lekérése ID alapján
@@ -213,11 +213,11 @@
         * ✅ deleteAddressById
         * ✅ updateAddressById 
     * users (Logikai)
-        * createUserWorker
-        * createUser
-        * validateEmail
-        * changePassword
-        * updateUser
+        * ❗✅ createUserWorker (hiányzik a tokenes rész)
+        * ❗✅ createUser (hiányzik a tokenes rész)
+        * ✅ validateEmailByToken
+        * ✅ changePassword
+        * ✅ updateUser
         * ✅ getUserById
         * ✅ getAllUsers
         * ✅ loginUser
