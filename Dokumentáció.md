@@ -224,6 +224,10 @@
         * ✅ logoutUser
         * ✅ changeAccess
         * ✅ deleteUser
+    * users_jobs
+        * ✅ addNewJobToUser
+        * ✅ deleteUserJob
+        * ✅ getAllJobsByUser
 
 # Business logic:
 * Regisztráció
