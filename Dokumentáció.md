@@ -242,6 +242,10 @@
         * ✅ getAllNonAcceptedAds
         * ✅ acceptAds
         * ✅ getAllAdsByUserId
+    * ads_counties 
+        * ✅ addCountyToAd - Megye kapcsolat létrehozása az ads_counties táblában (Megye hozzáadaása a hirdetéshez)
+        * deleteCountyFromAd - Megye kapcsolat az ads_counties táblából (Megye törlése a hirdetésből)
+        * getAllCountiesByAd - Egy hirdetéshez tartozó megyék lekérése
 
 # Business logic:
 * Regisztráció
