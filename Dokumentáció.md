@@ -135,7 +135,7 @@
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
     * ✅ getAllAdsByUserId - Hirdetések lekérése UserId alapján (nem törölt, nem elfogadott is)
 * ads_counties ✅
-    * ✅ addCountyToAd - Megye kapcsolat létrehozása az ads_counties táblában (Megye hozzáadaása a hirdetéshez)
+    * ✅ addNewCountyToAd - Megye kapcsolat létrehozása az ads_counties táblában (Megye hozzáadaása a hirdetéshez)
     * ✅ deleteCountyFromAd - Megye kapcsolat az ads_counties táblából (Megye törlése a hirdetésből)
     * ✅ getAllCountiesByAd - Egy hirdetéshez tartozó megyék lekérése
     * (update nem szükséges)
@@ -243,9 +243,9 @@
         * ✅ acceptAds
         * ✅ getAllAdsByUserId
     * ads_counties 
-        * ✅ addCountyToAd - Megye kapcsolat létrehozása az ads_counties táblában (Megye hozzáadaása a hirdetéshez)
-        * deleteCountyFromAd - Megye kapcsolat az ads_counties táblából (Megye törlése a hirdetésből)
-        * getAllCountiesByAd - Egy hirdetéshez tartozó megyék lekérése
+        * ✅ addNewCountyToAd
+        * ✅ deleteCountyFromAd
+        * ✅ getAllCountiesByAd
 
 # Business logic:
 * Regisztráció
