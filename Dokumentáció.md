@@ -129,7 +129,6 @@
     * ✅ getAdsById - Egy Hirdetés lekérése ID alapján
     * ✅ getJobFilteredAds - Hirdetések lekérése job feltételeknek megfelelően
     * ✅ getCountyFilteredAds - Hirdetések lekérése megye feltételeknek megfelelően
-    * ✅ filteringAds - Hirdetések lekérése változó szűrési feltétel szerint  
     * ✅ getFilteredAds - Hirdetések lekérése együttes szűrési feltétellel
     * ✅ getAllNonAcceptedAds - Elfogadásra váró hirdetések lekérése (Admin)
     * ✅ acceptAds - Hirdetés "érvényesítése" (Admin)
@@ -235,10 +234,7 @@
         * ✅ getAllAcceptedAds
         * ✅ getAllAds
         * ✅ getAdsById
-        *  getJobFilteredAds - Hirdetések lekérése job feltételeknek megfelelően
-        *  getCountyFilteredAds - Hirdetések lekérése megye feltételeknek megfelelően
-        *  filteringAds - Hirdetések lekérése változó szűrési feltétel szerint  
-        *  getFilteredAds - Hirdetések lekérése együttes szűrési feltétellel
+        * ✅ filteringAds - 4 eljárás beleépítve (getAllAcceptedAds, getJobFilteredAds, getCountyFilteredAds, getFilteredAds)
         * ✅ getAllNonAcceptedAds
         * ✅ acceptAds
         * ✅ getAllAdsByUserId
@@ -246,6 +242,64 @@
         * ✅ addNewCountyToAd
         * ✅ deleteCountyFromAd
         * ✅ getAllCountiesByAd
+    * jobs (Logikai)
+        * createJob - Munka létrehozása (Megrendelő hozza létre)
+        * deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
+        * updateJobByWorker - Munka módosítása szakember részről (végösszeg, megrendelő engedélyét módosítja)
+        * updateJobByCustomer - Munka módosítása megrendelői részről (munka leírás, szakember engedélyét módosítja)
+        * getAllJobsByCustomer - Minden adott megrendelőhöz köthető munka lekérése
+        * getAllJobsByWorker - Minden adott szakemberhez tartozó munka lekérése
+        * getAllJobs - Minden munka lekérése (Admin)
+        * changeJobStatus - Munka státuszának módosítása
+        * acceptByWorker - Szakember elfogadta
+        * acceptByCustomer - Megrendelő elfogadta
+    * companies
+        * createCompany - cég létrehozása
+        * getAllCompanies - Összes cég lekérése
+        * getCompanyById - Egy cég lekérése
+        * updateCompanyById - cég adatainak módosítása
+        * deleteCompanyById - cég törlése
+    * counties
+        * getAllCounties - Összes lekérése
+    * cities
+        * (külső forrás https://www.turabazis.hu/telepules_lista )
+    * Streets
+        * https://data2.openstreetmap.hu/utcanev.php?utcanevek=Moh%C3%A1cs
+    * jobtags
+        * getAllJobTags - összes Jobtag lekérése
+        * getJobTagById - Jobtagek lekérése
+    * messages (chats)
+        * createMessage - Üzenet létrehozása
+        * checkMessage - Üzenet lecsekkolása
+        * getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
+        * getAllMessages - Minden Üzenet lekérése (Admin)
+    * chats
+        * createChat - Chat létrehozása 2 user között, csak ha még nincs
+        * getAllChatsByUserId - Chatek lekérése ami 1 userhez köthető
+    * ratings (logikai,elfogadás)
+        * createRating - Értékelés létrehozása
+        * getAllRatings - Összes Értékelés lekérése (Admin)
+        * getRatingById - Egy Értékelés lekérése
+        * getAllRatingsByRatinger - Értékelések lekérése User (értékelő) alapján 
+          (❗ Ha, a user aki értékelt láthatja az elfogadásra váró értékeléseket, akkor itt módosítani kell az eljárást)
+        * getAllRatingsByRatinged - Értékelések lekérése User (értékelt) alapján 
+        * updateRatingById - Értékelés adatainak módosítása
+        * getAllNotAcceptedRatings - Minden nem elfogadott értékelés lekérése (Admin)
+        * acceptRating - Értékelés "érvényesítése" (Admin)
+        * deleteRatingById - Értékelés LOGIKAI törlése
+    * favorites
+        * addFavorite - Kedvenc "létrehozása"
+        * getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
+        * getFavoriteById - Egy Kedvenc lekérése
+        * deleteFavorite - Kedvenc eltávolítása
+    * Images (elfogadás)
+        * addNewImage - Kép hozzáadása
+        * deleteImage - Kép Törlése
+        * getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
+        * getImagesByUserId - Képek lekérése UserId alapján (szakember saját képei)
+        * getAllImages - Összes Kép lekérése (Admin)
+        * acceptImage - kép érvényesítése (Admin)
+        * getAllNotAcceptedImages - Összes elfogadásra váró kép lekérése (Admin)
 
 # Business logic:
 * Regisztráció
