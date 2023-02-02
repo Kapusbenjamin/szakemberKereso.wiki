@@ -244,13 +244,13 @@
         * ✅ getAllCountiesByAd
     * jobs (Logikai)
         * createJob - Munka létrehozása (Megrendelő hozza létre)
-        * deleteJob - Munka LOGIKAI törlése (mindkét fél által elfogadott munkát nem lehet felhasználó által törölni)
-        * updateJobByWorker - Munka módosítása szakember részről (végösszeg, megrendelő engedélyét módosítja)
-        * updateJobByCustomer - Munka módosítása megrendelői részről (munka leírás, szakember engedélyét módosítja)
+        * ✅ deleteJob
+        * ✅ updateJobByWorker
+        * ✅ updateJobByCustomer
         * ✅ getAllJobsByCustomer
         * ✅ getAllJobsByWorker
         * ✅ getAllJobs
-        * changeJobStatus - Munka státuszának módosítása
+        * changeJobStatus
         * acceptByWorker - Szakember elfogadta
         * acceptByCustomer - Megrendelő elfogadta
     * companies
