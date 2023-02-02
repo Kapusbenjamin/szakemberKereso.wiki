@@ -146,6 +146,7 @@
     * ✅ getAllJobsByCustomer - Minden adott megrendelőhöz köthető munka lekérése
     * ✅ getAllJobsByWorker - Minden adott szakemberhez tartozó munka lekérése
     * ✅ getAllJobs - Minden munka lekérése (Admin)
+    * ✅ getJobById - Munka adatainak lekérése id alapján
     * ✅ changeJobStatus - Munka státuszának módosítása
     * ✅ acceptByWorker - Szakember elfogadta
     * ✅ acceptByCustomer - Megrendelő elfogadta
@@ -243,16 +244,17 @@
         * ✅ deleteCountyFromAd
         * ✅ getAllCountiesByAd
     * jobs (Logikai)
-        * createJob - Munka létrehozása (Megrendelő hozza létre)
+        * ✅ createJob
         * ✅ deleteJob
         * ✅ updateJobByWorker
         * ✅ updateJobByCustomer
         * ✅ getAllJobsByCustomer
         * ✅ getAllJobsByWorker
         * ✅ getAllJobs
-        * changeJobStatus
-        * acceptByWorker - Szakember elfogadta
-        * acceptByCustomer - Megrendelő elfogadta
+        * ✅ getJobById 
+        * ✅ changeJobStatus
+        * ✅ acceptByWorker
+        * ✅ acceptByCustomer
     * companies
         * createCompany - cég létrehozása
         * getAllCompanies - Összes cég lekérése
