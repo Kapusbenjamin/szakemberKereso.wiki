@@ -152,7 +152,6 @@
     * ✅ acceptByCustomer - Megrendelő elfogadta
 * ✅ companies
     * ✅ createCompany - cég létrehozása
-    * ✅ getAllCompanies - Összes cég lekérése
     * ✅ getCompanyById - Egy cég lekérése
     * ✅ updateCompanyById - cég adatainak módosítása
     * ✅ deleteCompanyById - cég törlése
@@ -256,20 +255,19 @@
         * ✅ acceptByWorker
         * ✅ acceptByCustomer
     * companies
-        * createCompany - cég létrehozása
-        * getAllCompanies - Összes cég lekérése
-        * getCompanyById - Egy cég lekérése
-        * updateCompanyById - cég adatainak módosítása
-        * deleteCompanyById - cég törlése
+        * ✅ createCompany
+        * ✅ getCompanyById
+        * ✅ updateCompanyById
+        * ❗ deleteCompanyById - szakember létrehozáskor cég és azzal address is létrejöhet, a címek megegyezhetnek?! eljárások/business logic módosítás szükséges
     * counties
-        * getAllCounties - Összes lekérése
+        * ✅ getAllCounties
     * cities
         * (külső forrás https://www.turabazis.hu/telepules_lista )
     * Streets
         * https://data2.openstreetmap.hu/utcanev.php?utcanevek=Moh%C3%A1cs
     * jobtags
-        * getAllJobTags - összes Jobtag lekérése
-        * getJobTagById - Jobtagek lekérése
+        * ✅ getAllJobTags
+        * ✅ getJobTagById
     * messages (chats)
         * createMessage - Üzenet létrehozása
         * checkMessage - Üzenet lecsekkolása
