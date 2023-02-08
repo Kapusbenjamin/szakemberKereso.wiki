@@ -288,10 +288,10 @@
         * acceptRating - Értékelés "érvényesítése" (Admin)
         * deleteRatingById - Értékelés LOGIKAI törlése
     * favorites
-        * addFavorite - Kedvenc "létrehozása"
-        * getAllfavoritesByUserId - Összes Kedvenc lekérése UserId alaján
-        * getFavoriteById - Egy Kedvenc lekérése
-        * deleteFavorite - Kedvenc eltávolítása
+        * ✅ addFavorite
+        * ✅ getAllfavoritesByUserId
+        * ✅ getFavoriteById
+        * ✅ deleteFavorite
     * Images (elfogadás)
         * addNewImage - Kép hozzáadása
         * deleteImage - Kép Törlése
