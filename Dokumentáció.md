@@ -194,7 +194,7 @@
     * ✅ getFavoriteById - Egy Kedvenc lekérése
     * ✅ deleteFavorite - Kedvenc eltávolítása
 * ✅ Images (elfogadás)
-    * ✅ addNewImage - Kép hozzáadása
+    * ✅ addImage - Kép hozzáadása
     * ✅ deleteImage - Kép Törlése
     * ✅ getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
     * ✅ getImagesByUserId - Képek lekérése UserId alapján (szakember saját képei)
@@ -292,14 +292,14 @@
         * ✅ getAllfavoritesByUserId
         * ✅ getFavoriteById
         * ✅ deleteFavorite
-    * Images (elfogadás)
-        * addNewImage - Kép hozzáadása
-        * deleteImage - Kép Törlése
-        * getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
-        * getImagesByUserId - Képek lekérése UserId alapján (szakember saját képei)
-        * getAllImages - Összes Kép lekérése (Admin)
-        * acceptImage - kép érvényesítése (Admin)
-        * getAllNotAcceptedImages - Összes elfogadásra váró kép lekérése (Admin)
+    * Images
+        * ✅ addImage
+        * ✅ deleteImage
+        * ✅ getAllAcceptedImagesByUserId
+        * ✅ getImagesByUserId
+        * ✅ getAllImages
+        * ✅ acceptImage
+        * ✅ getAllNotAcceptedImages
 
 # Business logic:
 * Regisztráció
