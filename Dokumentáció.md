@@ -171,7 +171,7 @@
     * ✅ getJobTagById - Jobtagek lekérése
 * ✅ messages (chats)
     * ✅ createMessage - Üzenet létrehozása
-    * ✅ checkMessage - Üzenet lecsekkolása
+    * ✅ checkMessage - Üzenet lecsekkolása chat_id és receiver_id alapján
     * ✅ getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
     * ✅ getAllMessages - Minden Üzenet lekérése (Admin)
 * ✅ chats
@@ -269,13 +269,13 @@
         * ✅ getAllJobTags
         * ✅ getJobTagById
     * messages (chats)
-        * createMessage - Üzenet létrehozása
-        * checkMessage - Üzenet lecsekkolása
-        * getAllMessagesBetweenUsers - User1 és user2 között lezajló üzenetek lekérése
-        * getAllMessages - Minden Üzenet lekérése (Admin)
+        * ✅ createMessage
+        * ✅ checkMessage
+        * ✅ getAllMessagesBetweenUsers
+        * ✅ getAllMessages
     * chats
-        * createChat - Chat létrehozása 2 user között, csak ha még nincs
-        * getAllChatsByUserId - Chatek lekérése ami 1 userhez köthető
+        * ✅ createChat
+        * ✅ getAllChatsByUserId
     * ratings (logikai,elfogadás)
         * createRating - Értékelés létrehozása
         * getAllRatings - Összes Értékelés lekérése (Admin)
