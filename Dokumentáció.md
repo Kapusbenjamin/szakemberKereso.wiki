@@ -276,17 +276,16 @@
     * chats
         * ✅ createChat
         * ✅ getAllChatsByUserId
-    * ratings (logikai,elfogadás)
-        * createRating - Értékelés létrehozása
-        * getAllRatings - Összes Értékelés lekérése (Admin)
-        * getRatingById - Egy Értékelés lekérése
-        * getAllRatingsByRatinger - Értékelések lekérése User (értékelő) alapján 
-          (❗ Ha, a user aki értékelt láthatja az elfogadásra váró értékeléseket, akkor itt módosítani kell az eljárást)
-        * getAllRatingsByRatinged - Értékelések lekérése User (értékelt) alapján 
-        * updateRatingById - Értékelés adatainak módosítása
-        * getAllNotAcceptedRatings - Minden nem elfogadott értékelés lekérése (Admin)
-        * acceptRating - Értékelés "érvényesítése" (Admin)
-        * deleteRatingById - Értékelés LOGIKAI törlése
+    * ratings
+        * ✅ createRating
+        * ✅ getAllRatings
+        * ✅ getRatingById
+        * ✅ getAllRatingsByRatinger
+        * ✅ getAllRatingsByRatinged
+        * ✅ updateRatingById
+        * ✅ getAllNotAcceptedRatings
+        * ✅ acceptRating
+        * ✅ deleteRatingById
     * favorites
         * ✅ addFavorite
         * ✅ getAllfavoritesByUserId
