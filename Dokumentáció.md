@@ -115,6 +115,7 @@
     * ✅ logoutUser - user státuszának módosítása
     * ✅ changeAccess - alap User szakemberré változtatása, szakember adatok módosítása
     * ✅ deleteUser - user LOGIKAI törlése
+    * ✅ getTokenByEmail - user email alapján visszadja a tokent (elfelejtett jelszóhoz)
 * users_jobs ✅
     * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember)
     * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember)
