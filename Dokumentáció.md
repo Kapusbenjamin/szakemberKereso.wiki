@@ -118,9 +118,9 @@
     * ✅ forgotPassword - user email alapján létrehoz egy tokent (elfelejtett jelszóhoz)
     * ✅ resetPassword - user jelszavának módosítása miután elfelejtette, email alapján, token ellenőrzéssel
 * users_jobs ✅
-    * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember)
-    * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember)
-    * ✅ getAllJobsByUser - egy user összes szakmájának lekérése (szakember)
+    * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember/admin)
+    * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember/admin)
+    * ✅ getAllJobsByUser - egy user összes szakmájának lekérése
     * (Update nem szükséges update = meglévő törlése új hozzáadása)
 * ads (Logikai,elfogadás)
     * ✅ createAd - Új hirdetés létrehozása (szakember által, beszúrás ❗ ads_counties táblába)
