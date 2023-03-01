@@ -210,7 +210,7 @@
 * End-pointok:
     * addresses:
         * ✅ getAddressById
-        * ✅ createAddress
+        * ❗❗❗✅ createAddress - eddig nem használjuk, kikommentelve van, ha nem kell törölhető
         * ✅ deleteAddressById
         * ✅ updateAddressById 
     * users (Logikai)
