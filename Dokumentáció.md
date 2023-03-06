@@ -214,8 +214,8 @@
         * ✅ deleteAddressById
         * ✅ updateAddressById 
     * users (Logikai)
-        * ❗✅ createUserWorker (hiányzik a tokenes rész)
-        * ❗✅ createUser (hiányzik a tokenes rész)
+        * ✅ createUserWorker
+        * ✅ createUser
         * ✅ validateEmailByToken
         * ✅ changePassword
         * ✅ updateUser
@@ -237,7 +237,7 @@
         * ✅ updateAd
         * ✅ getAllAcceptedAds
         * ✅ getAllAds
-        * ✅ getAdsById
+        * ❗✅ getAdsById - Jogosultság nem tisztázott
         * ✅ filteringAds - 4 eljárás beleépítve (getAllAcceptedAds, getJobFilteredAds, getCountyFilteredAds, getFilteredAds)
         * ✅ getAllNonAcceptedAds
         * ✅ acceptAds
