@@ -159,6 +159,7 @@
     * ✅ deleteCompanyById - cég törlése
 * counties
     * ✅ getAllCounties - Összes lekérése
+    * ✅ getCountyById - Id alapján megye lekérése 
 * cities
     * (külső forrás https://www.turabazis.hu/telepules_lista )
 * Streets
