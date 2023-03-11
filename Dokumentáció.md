@@ -198,6 +198,7 @@
     * ✅ deleteFavorite - Kedvenc eltávolítása
 * ✅ Images (elfogadás)
     * ✅ addImage - Kép hozzáadása
+    * ✅ getImageById - Kép lekérése Id alapján
     * ✅ deleteImage - Kép Törlése
     * ✅ getAllAcceptedImagesByUserId - Minden elfogadott kép lekérése
     * ✅ getImagesByUserId - Képek lekérése UserId alapján (szakember saját képei)
