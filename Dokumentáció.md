@@ -117,6 +117,7 @@
     * ✅ deleteUser - user LOGIKAI törlése
     * ✅ forgotPassword - user email alapján létrehoz egy tokent (elfelejtett jelszóhoz)
     * ✅ resetPassword - user jelszavának módosítása miután elfelejtette, email alapján, token ellenőrzéssel
+    * ✅ isEmailUnique - user email ellenőrzése, hogy egyedi-e
 * users_jobs ✅
     * ✅ addNewJobToUser - Új User - Jobs_tag kapcsolat a users_jobs táblába (szakember/admin)
     * ✅ deleteUserJob - User egy szakmájának eltávolítása (szakember/admin)
