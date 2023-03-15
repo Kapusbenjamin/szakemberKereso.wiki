@@ -129,7 +129,7 @@
     * ✅ updateAd - Hirdetés módosítása
     * ✅ getAllAcceptedAds - Minden elfogadott hirdetés lekérése (elfogadott, nem törölt)
     * ✅ getAllAds - Összes hirdetés lekérése (Admin)
-    * ✅ getAdsById - Egy Hirdetés lekérése ID alapján
+    * ✅ getAdById - Egy Hirdetés lekérése ID alapján
     * ✅ getJobFilteredAds - Hirdetések lekérése job feltételeknek megfelelően
     * ✅ getCountyFilteredAds - Hirdetések lekérése megye feltételeknek megfelelően
     * ✅ getFilteredAds - Hirdetések lekérése együttes szűrési feltétellel
@@ -240,7 +240,7 @@
         * ✅ updateAd
         * ✅ getAllAcceptedAds
         * ✅ getAllAds
-        * ❗✅ getAdsById - Jogosultság nem tisztázott
+        * ❗✅ getAdById - Jogosultság nem tisztázott
         * ✅ filteringAds - 4 eljárás beleépítve (getAllAcceptedAds, getJobFilteredAds, getCountyFilteredAds, getFilteredAds)
         * ✅ getAllNonAcceptedAds
         * ✅ acceptAds
