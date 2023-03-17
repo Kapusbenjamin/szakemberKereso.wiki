@@ -186,7 +186,7 @@
     * ✅ getAllRatings - Összes Értékelés lekérése (Admin)
     * ✅ getRatingById - Egy Értékelés lekérése
     * ✅ getAllRatingsByRatinger - Értékelések lekérése User (értékelő) alapján 
-      (❗ Ha, a user aki értékelt láthatja az elfogadásra váró értékeléseket, akkor itt módosítani kell az eljárást)
+      (❗ Ha, a user aki értékelt nem láthatja az elfogadásra váró értékeléseket, akkor itt módosítani kell az eljárást)
     * ✅ getAllRatingsByRatinged - Értékelések lekérése User (értékelt) alapján 
     * ✅ updateRatingById - Értékelés adatainak módosítása
     * ✅ getAllNotAcceptedRatings - Minden nem elfogadott értékelés lekérése (Admin)
